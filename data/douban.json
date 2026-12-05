@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-26T17:07:37+00:00",
+  "generated_at": "2026-12-05T18:13:20+00:00",
   "records": [
     {
       "source": "douban",
@@ -437,6 +437,18 @@
     {
       "source": "douban",
       "category": "book",
+      "status": "collect",
+      "douban_id": "6265745",
+      "title": "银河系搭车客指南",
+      "url": "https://book.douban.com/subject/6265745/",
+      "rating": 4,
+      "comment": "",
+      "tags": [],
+      "marked_at": "2026-12-05"
+    },
+    {
+      "source": "douban",
+      "category": "book",
       "status": "wish",
       "douban_id": "4820710",
       "title": "1984",
@@ -709,6 +721,18 @@
       "comment": "",
       "tags": [],
       "marked_at": "2025-10-17"
+    },
+    {
+      "source": "douban",
+      "category": "book",
+      "status": "wish",
+      "douban_id": "10488563",
+      "title": "宇宙尽头的餐馆",
+      "url": "https://book.douban.com/subject/10488563/",
+      "rating": null,
+      "comment": "",
+      "tags": [],
+      "marked_at": "2026-12-05"
     },
     {
       "source": "douban",

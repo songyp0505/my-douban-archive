@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T05:40:04+00:00",
+  "generated_at": "2026-12-21T10:56:23+00:00",
   "records": [
     {
       "source": "douban",
@@ -883,7 +883,7 @@
       "category": "book",
       "status": "wish",
       "douban_id": "36025368",
-      "title": "牛虻 : 磨铁经典第二辑",
+      "title": "牛虻",
       "url": "https://book.douban.com/subject/36025368/",
       "rating": null,
       "comment": "",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T10:56:23+00:00",
+  "generated_at": "2026-12-24T19:00:02+00:00",
   "records": [
     {
       "source": "douban",
@@ -2313,6 +2313,24 @@
         "复联4"
       ],
       "release_year": 2019
+    },
+    {
+      "source": "douban",
+      "category": "movie",
+      "status": "collect",
+      "douban_id": "36011202",
+      "title": "复仇者联盟5 / Avengers: Doomsday",
+      "url": "https://movie.douban.com/subject/36011202/",
+      "rating": 3,
+      "comment": "",
+      "tags": [],
+      "marked_at": "2026-12-24",
+      "media_type": "movie",
+      "aliases": [
+        "复仇者联盟5：毁灭之日",
+        "复仇者联盟5：末日降临(港)"
+      ],
+      "release_year": 2026
     },
     {
       "source": "douban",

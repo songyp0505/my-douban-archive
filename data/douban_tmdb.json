@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:03:10+00:00",
+  "generated_at": "2026-12-25T10:55:09+00:00",
   "items": {
     "10440138": {
       "imdb_id": null,
@@ -7210,6 +7210,27 @@
       "tmdb_id": "125988",
       "tmdb_title": "末日地堡",
       "year_source": "emby"
+    },
+    "36924132": {
+      "aliases": [
+        "娱乐行业",
+        "慢慢地，强烈地"
+      ],
+      "douban_year": 2026,
+      "episode_count": null,
+      "imdb_id": null,
+      "match_method": "title_year",
+      "original_title": null,
+      "poster_path": "/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
+      "production_year": 2026,
+      "resolved_type": "tv",
+      "source": "github:tmdb",
+      "source_media_type": "tv",
+      "source_title": "梦响年代 / 천천히 강렬하게",
+      "status": "resolved",
+      "tmdb_id": "256726",
+      "tmdb_title": "梦响年代",
+      "year_source": "tmdb"
     },
     "36963176": {
       "imdb_id": null,

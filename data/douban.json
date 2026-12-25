@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-24T19:00:02+00:00",
+  "generated_at": "2026-12-25T10:52:02+00:00",
   "records": [
     {
       "source": "douban",
@@ -10769,6 +10769,24 @@
         "追杀夏娃(台)"
       ],
       "release_year": 2018
+    },
+    {
+      "source": "douban",
+      "category": "movie",
+      "status": "wish",
+      "douban_id": "36924132",
+      "title": "梦响年代 / 천천히 강렬하게",
+      "url": "https://movie.douban.com/subject/36924132/",
+      "rating": null,
+      "comment": "",
+      "tags": [],
+      "marked_at": "2026-12-25",
+      "media_type": "tv",
+      "aliases": [
+        "娱乐行业",
+        "慢慢地，强烈地"
+      ],
+      "release_year": 2026
     },
     {
       "source": "douban",

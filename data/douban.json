@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T10:52:02+00:00",
+  "generated_at": "2026-12-26T01:24:47+00:00",
   "records": [
     {
       "source": "douban",
@@ -985,6 +985,18 @@
       "comment": "",
       "tags": [],
       "marked_at": "2025-03-04"
+    },
+    {
+      "source": "douban",
+      "category": "book",
+      "status": "wish",
+      "douban_id": "27120243",
+      "title": "转型中的地方政府 : 官员激励与治理",
+      "url": "https://book.douban.com/subject/27120243/",
+      "rating": null,
+      "comment": "",
+      "tags": [],
+      "marked_at": "2026-12-26"
     },
     {
       "source": "douban",
